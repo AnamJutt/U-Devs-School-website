@@ -1,0 +1,161 @@
+body {
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+  color: #1E293B;
+  background-color: #F8FAFC;
+}
+
+/* Navbar  */
+.navbar {
+  transition: all 0.4s ease-in-out;
+}
+.navbar.scrolled {
+  background-color: #1E3A8A !important;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.navbar .nav-link {
+  color: #1E3A8A;
+  font-weight: 500;
+  margin: 0 8px;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #FACC15;
+}
+.navbar-brand {
+  color: #1E3A8A !important;
+}
+.btn-outline-primary {
+  border: 2px solid #1E3A8A;
+  color: #1E3A8A;
+  transition: all 0.3s ease;
+}
+.btn-outline-primary:hover {
+  background-color: #1E3A8A;
+  color: #fff;
+}
+.btn-warning {
+  background-color: #FACC15;
+  border: none;
+  color: #1E3A8A;
+}
+.btn-warning:hover {
+  background-color: #EAB308;
+  color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(rgba(30, 58, 138, 0.75), rgba(30, 58, 138, 0.75)), url('images/schoolhero.jpg') center/cover no-repeat;
+}
+.hero-section h1 {
+  font-size: 3rem;
+  color: #fff;
+}
+.hero-section p {
+  color: #fef9c3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.btn-warning {
+  background-color: #FACC15;
+  border: none;
+  color: #1E3A8A;
+  font-weight: 600;
+}
+.btn-warning:hover {
+  background-color: #EAB308; 
+  color: #fff;
+}
+
+/* Cards & Subjects */
+.card {
+  border: none;
+  border-radius: 12px;
+}
+.subject-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+.subject-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #1E3A8A;
+}
+
+/* Faculty Section*/
+.faculty-card {
+  transition: all 0.4s ease;
+  border: 2px solid transparent;
+}
+.faculty-card:hover {
+  transform: translateY(-10px);
+  border-color: #FACC15;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+.faculty-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+ 
+}
+.faculty-card:hover .faculty-img {
+  transform: scale(1.05);
+}
+.underline {
+  width: 100px;
+  height: 4px;
+  background-color: #FACC15;
+  border-radius: 2px;
+}
+
+/* Form */
+form {
+  border-radius: 12px;
+}
+.form-control, .form-select {
+  border-radius: 8px;
+}
+.btn-primary {
+  background-color: #1E3A8A;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #172554;
+}
+
+/* Footer */
+footer {
+  background-color: #1E3A8A;
+  color: #fff;
+}
+footer a {
+  color: #FACC15;
+  text-decoration: none;
+  transition: 0.3s;
+}
+footer a:hover {
+  opacity: 0.8;
+  color: #EAB308;
+}
+
+/* Alert Message */
+#ackMessage {
+  border-left: 5px solid #FACC15;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
